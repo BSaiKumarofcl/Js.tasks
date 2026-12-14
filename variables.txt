@@ -1,0 +1,199 @@
+1)Declare a variable using var.
+
+var name="Sai";
+console.log(name);
+
+2)Declare a variable using let.
+
+let age=23;
+console.log(age);
+
+3)Declare a variable using const.
+
+const course="Fullstack Development";
+console.log(course);
+
+4)Try reassignment using all three.
+
+var a=10;
+a=20;
+
+let b=30;
+b=40;
+
+const c=50; //"it cannot be reassigned"
+
+console.log(a,b,c);
+
+5)Try redeclaration using all three.
+
+var x = 10;
+var x = 20; // Allowed
+
+let y = 30;
+// let y = 40; // Error
+
+const z = 50;
+// const z = 60; // Error
+
+
+6)Create an if block using var.
+
+if (true){
+    var num=100;
+}
+console.log(num);
+
+7. Create an if block using let
+
+if (true) {
+    let num = 200;
+    console.log(num);
+}
+// console.log(num); // Error: Outside block
+
+8. Create a function using var
+
+function display() {
+    var message = "Hello JavaScript";
+    console.log(message);
+}
+display();
+
+9. Practice a for loop using var
+
+for (var i=1; i <= 5; i++){
+console.log(i)
+}
+
+
+10.Experiment with var hoisting
+
+console.log(a);
+var a = 10;
+
+op:undefined
+
+11.Experiment with let hoisting
+
+// console.log(b); // ReferenceError
+let b = 20;
+console.log(b);
+
+
+12. Experiment with const hoisting
+
+// console.log(c); // ReferenceError
+const c = 30;
+console.log(c);
+
+13. Create an object using const
+
+const student = {
+    name: "Anil",
+    age: 24
+};
+console.log(student);
+
+
+14. Modify an object property
+
+const student = {
+    name: "Anil",
+    age: 24
+};
+
+student.age = 25;
+console.log(student.age);
+
+
+15. Create an array using const
+
+const fruits = ["Apple", "Mango", "Orange"];
+console.log(fruits);
+
+
+16. Add a new element using push()
+
+const fruits = ["Apple", "Mango"];
+fruits.push("Orange");
+console.log(fruits);
+
+
+17. Practice string length
+
+let text = "JavaScript";
+console.log(text.length);
+
+18. Practice toUpperCase()
+
+let text = "hello";
+console.log(text.toUpperCase());
+
+Output: HELLO
+
+
+19. Practice toLowerCase()
+
+let text = "HELLO";
+console.log(text.toLowerCase());
+
+Output: hello
+
+20. Practice trim()
+
+let text = "  Hello World  ";
+console.log(text.trim());
+
+Output: Hello World
+
+
+21. Practice includes()
+
+let text = "JavaScript Programming";
+console.log(text.includes("Script"));
+
+output: True
+
+22. Practice slice()
+
+let text = "JavaScript";
+console.log(text.slice(0, 4));
+
+Output: Java
+
+23. Create a template literal
+
+let name = "Anil";
+let age = 24;
+
+console.log(`My name is ${name} and my age is ${age}`);
+
+output: My name is anil and my age is 24
+
+24. Examples for all primitive data types
+JavaScript has 7 primitive data types.
+
+let name = "Anil";           // String
+let age = 24;                // Number
+let isStudent = true;        // Boolean
+let salary;                  // Undefined
+let result = null;           // Null
+let bigNumber = 123456789n;  // BigInt
+let uniqueId = Symbol("id"); // Symbol
+
+console.log(name, age, isStudent, salary, result, bigNumber, uniqueId);
+
+
+25. Create an object and an array
+
+const employee = {
+    name: "Anil",
+    age: 24,
+    department: "IT"
+};
+
+const skills = ["Python", "JavaScript", "SQL"];
+
+console.log(employee);
+console.log(skills);
