@@ -1,0 +1,131 @@
+1) What are the seven primitive data types in JS?
+
+let name ="Sai"           //string
+let age= 23               //number
+let big number= 848949988 //BigInt
+let IslogedIn = true      //Boolean
+let a                     //undefined
+let instructor =null      //Null
+let Id=symbol("Id")       //Symbol
+
+2)Difference between undefined and null?
+
+undefined : A variable is declared but no value assigned
+Null      : An intentional absence of value.
+
+let a;
+console.log(a); // undefined
+
+let instructor = null;
+console.log(instructor); // null
+
+3. What is the output of console.log("5" + 5)?
+55
+
+4. Difference between == and ===?
+Operator	Meaning
+==	Checks value after type conversion
+===	Checks value and data type
+
+console.log(5 == "5");  // true
+console.log(5 === "5"); // false 
+
+
+
+5. What is the output of Number("100") + 20?
+Output:
+120
+
+6. Create an object called employee with id, name and salary.
+
+let employee {
+
+name : "sai"
+age : 23
+salary : 25000
+};
+console.log(employee);
+console.log(employee.name);
+
+
+
+7. Create an array of five city names and print the third city.
+
+let cities = ["Hyderabad", "Chennai", "Bangalore", "Mumbai", "Delhi"];
+
+console.log(cities[2]);
+
+
+Output: Bangalore
+
+
+8. Use map() to multiply every number in [2, 4, 6] by 3.
+
+let numbers =[2, 4, 6];
+let result = numbers.map(num => num * 3);
+console.log(result);
+
+[6, 12, 18]
+
+
+9. Use filter() to select marks greater than or equal to 50.
+
+let marks = [30, 50, 75, 40, 90];
+
+let result = marks.filter(mark => mark >= 50);
+
+console.log(result);
+
+[50, 75, 90]
+
+
+10. Write a function that accepts two numbers and returns their product.
+
+function multiply(a,b){
+return(a * b);
+}
+console.log(multiply(5,10);
+
+
+11. Use if...else to check whether a number is positive or negative.
+
+let num = 10;
+
+if (num > 0) {
+    console.log("Positive number");
+}
+else if (num < 0) {
+    console.log("Negative number");
+}
+else {
+    console.log("Zero");
+}
+
+
+output :
+Positive number
+
+
+12. Create a switch statement for the roles admin, student and mentor.
+
+let role ="Student"
+
+switch (role) {
+    case "admin":
+      console.log("Welcome Admin");
+      break;
+
+    case "student":
+        console.log("Welcome Student");
+        break;
+
+    case "mentor":
+        console.log("Welcome Mentor");
+        break;
+
+    default:
+        console.log("Invalid Role");
+}
+
+
+Output : Welcome Student
